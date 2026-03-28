@@ -1,0 +1,2 @@
+"""Crisis Command package."""
+

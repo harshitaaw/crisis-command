@@ -1,0 +1,12 @@
+PyQt6
+PyQt6-WebEngine
+groq
+pyqtgraph
+requests
+feedparser
+python-dotenv
+pygame
+reportlab
+SpeechRecognition
+pyaudio
+pyttsx3
