@@ -8,11 +8,10 @@
 [![NewsAPI](https://img.shields.io/badge/NewsAPI-Headlines-142061?style=flat)](https://newsapi.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows-0078D6?style=flat&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-[![Made with love by TechyTea](https://img.shields.io/badge/Made%20with%20%E2%9D%A4%EF%B8%8F%20by-TechyTea-ff69b4?style=flat)](https://github.com/harshitaaw)
+[![Made by Harshita](https://img.shields.io/badge/Made%20by-Harshita-ff69b4?style=flat)](https://github.com/harshitaaw)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-crisis--command-181717?style=flat&logo=github)](https://github.com/harshitaaw/crisis-command)
 
 **Repository:** [github.com/harshitaaw/crisis-command](https://github.com/harshitaaw/crisis-command)
-
 
 ---
 
@@ -35,7 +34,7 @@ Millions of Indians face crime, harassment, or crisis without knowing **which la
 
 **Crisis Command** is a civic intelligence **desktop experience** that closes that gap through **exploration and play**. You move from a **3D world view** into **India’s states**, open a **live crisis dashboard** grounded in real crime data and headlines, and work alongside **ARIA** — an AI analyst that speaks, listens, and reasons with **Indian law, helplines, and NGOs** in plain language.
 
-It is built for a hackathon **AI + Gaming** theme: not entertainment for its own sake, but **gameful discovery** that makes legal literacy and crisis response feel **immediate, human, and actionable**.
+The design emphasizes **gameful discovery**: not entertainment alone, but an interface that makes legal literacy and crisis response feel **immediate, human, and actionable**.
 
 ---
 
@@ -191,7 +190,7 @@ python main.py
 | **Groq** | [console.groq.com](https://console.groq.com) | **Free** tier available |
 | **NewsAPI** | [newsapi.org](https://newsapi.org) | **Free** developer tier |
 
-> **Both Groq and NewsAPI offer free access suitable for demos and hackathons.** Keep keys in `.env` and never commit them.
+> **Both Groq and NewsAPI offer free tiers suitable for development and demos.** Keep keys in `.env` and never commit them.
 
 **Security:** `.env`, `conversations.json`, and virtualenv folders are listed in [`.gitignore`](.gitignore). Do not paste API keys into issues or pull requests.
 
@@ -234,14 +233,6 @@ python main.py
 
 ---
 
-## 🏆 Hackathon Context
-
-Built for **[Hackathon Name]** — **AI + Gaming** track, by **Team TechyTea**, in **~48 hours**.
-
-**Core innovation:** a **civic intelligence game** where an **AI analyst knows Indian law and institutions** and can **talk and listen in real time**, turning abstract rights into **guided, state-aware action** on the desktop.
-
----
-
 ## 🗺️ Future Roadmap
 
 - [x] 3D world globe exploration  
@@ -266,7 +257,7 @@ Contributions are welcome. Please open an **issue** first for larger changes, th
 
 ## 📜 License
 
-**MIT License** — **TechyTea** © 2026
+**MIT License** — **Harshita** © 2026
 
 See [LICENSE](LICENSE) for full text.
 
@@ -274,7 +265,7 @@ See [LICENSE](LICENSE) for full text.
 
 ## 💜 Made By
 
-**Team TechyTea**  
+**Harshita**  
 *Built with passion for civic tech and AI.*
 
 - **GitHub:** [@harshitaaw](https://github.com/harshitaaw)
