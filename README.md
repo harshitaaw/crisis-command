@@ -13,7 +13,6 @@
 
 **Repository:** [github.com/harshitaaw/crisis-command](https://github.com/harshitaaw/crisis-command)
 
-Built for hackathon — **AI + Gaming** track
 
 ---
 
