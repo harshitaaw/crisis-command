@@ -2,11 +2,12 @@
 .env
 .env.local
 .env.*.local
+.envrc
 *.pem
 
 # --- Python ---
 __pycache__/
-*.py[cod]
+*.py[codz]
 *$py.class
 *.so
 .Python
@@ -22,6 +23,7 @@ parts/
 sdist/
 var/
 wheels/
+share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
@@ -30,6 +32,8 @@ MANIFEST
 venv/
 ENV/
 env/
+env.bak/
+venv.bak/
 
 # --- IDE / OS ---
 .idea/
@@ -48,8 +52,14 @@ crisis_command/temp/*
 # --- Test / coverage ---
 .pytest_cache/
 .coverage
+.coverage.*
 htmlcov/
 .mypy_cache/
+.tox/
+.nox/
 
-# --- Cursor / tooling (optional) ---
+# --- Tooling ---
+.ruff_cache/
 .cursor/
+.cursorignore
+.cursorindexingignore
